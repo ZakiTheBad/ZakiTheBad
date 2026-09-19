@@ -1,4 +1,4 @@
-# Salut, moi c’est Nono 👋
+# Salut, moi c’est Zaki👋
 
 Je développe des projets en m’appuyant sur l’intelligence artificielle pour explorer plus rapidement les idées, automatiser certaines tâches et construire des outils utiles.
 
