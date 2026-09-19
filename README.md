@@ -1,37 +1,34 @@
-# Salut, moi c’est Zaki👋
+# ZakiTheBad
 
-Je développe des projets en m’appuyant sur l’intelligence artificielle pour explorer plus rapidement les idées, automatiser certaines tâches et construire des outils utiles.
+### Builder indépendant · IA générative · Automatisation · Expérimentation
 
-## Ce que je fais
+Je construis des outils et des expériences en combinant développement logiciel, intelligence artificielle et automatisation.
 
-- 🤖 Utilisation de l’IA pour développer, expérimenter et résoudre des problèmes
-- 🧩 Création d’applications et d’outils web
-- ⚙️ Automatisation de workflows et intégration de services
-- 🧠 Conception de systèmes qui combinent créativité humaine et puissance des modèles d’IA
-- 🛠️ Amélioration, test et maintenance de projets existants
+L’IA me sert à explorer plus vite, prototyper, analyser et transformer des idées en systèmes utilisables. Je garde le contrôle sur l’architecture, les choix techniques et la qualité du résultat.
 
-## Ma façon de travailler
+## Ce que je construis
 
-L’IA est un outil, pas un remplacement de la réflexion. Je l’utilise pour générer des idées, accélérer le prototypage, analyser du code et explorer différentes solutions, tout en gardant le contrôle sur les décisions, la qualité et le résultat final.
+- 🤖 Outils utilisant l’intelligence artificielle
+- ⚙️ Automatisations et workflows
+- 🧩 Applications web et expériences interactives
+- 🧪 Prototypes pour tester rapidement des idées
+- 🛠️ Systèmes simples, utiles et maintenables
 
-## Stack
+## Technologies
 
-```text
-JavaScript · TypeScript · React · Node.js · Python · SQL · Git · IA générative
-```
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Philosophie
+## Principes
 
-> Une idée devient intéressante lorsqu’elle est transformée en quelque chose d’utilisable.
+> Comprendre le problème. Réduire le bruit. Construire la bonne solution.
 
-Je construis, je teste, j’améliore et j’apprends en permanence grâce à la rencontre entre développement, automatisation et intelligence artificielle.
+Je privilégie les projets lisibles, les expérimentations concrètes et les outils qui apportent réellement quelque chose.
 
-## Me retrouver
+## Contact
 
 - GitHub : [@ZakiTheBad](https://github.com/ZakiTheBad)
-- LinkedIn : 
-- Site : 
-
----
-
-⭐ Si un projet t’est utile, pense à lui laisser une étoile.
