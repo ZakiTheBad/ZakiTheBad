@@ -1,14 +1,13 @@
 # ZakiTheBad
 
-### Builder indépendant · IA générative · Automatisation · Expérimentation
+### Builder indépendant · Développement logiciel · Automatisation · Expérimentation
 
-Je construis des outils et des expériences en combinant développement logiciel, intelligence artificielle et automatisation.
+Je construis des outils et des expériences en combinant développement logiciel et automatisation.
 
-L’IA me sert à explorer plus vite, prototyper, analyser et transformer des idées en systèmes utilisables. Je garde le contrôle sur l’architecture, les choix techniques et la qualité du résultat.
+Je conçois, prototype et transforme des idées en systèmes utilisables, en gardant le contrôle sur l’architecture, les choix techniques et la qualité du résultat.
 
 ## Ce que je construis
 
-- 🤖 Outils utilisant l’intelligence artificielle
 - ⚙️ Automatisations et workflows
 - 🧩 Applications web et expériences interactives
 - 🧪 Prototypes pour tester rapidement des idées
